@@ -12,4 +12,5 @@ count = Counter(text)
 print("hl")
 result = [ch for ch,freq in count.items() if freq ==1]
 print(result)
-print("hey")
+print("hesasgi")
+
